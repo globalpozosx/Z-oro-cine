@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0b2422"/><stop offset="1" stop-color="#a7c8c4"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <g fill="#f7f7f2">
+    <circle cx="440" cy="330" r="120"/><circle cx="520" cy="280" r="110"/><circle cx="600" cy="350" r="130"/>
+    <circle cx="690" cy="285" r="105"/><circle cx="760" cy="360" r="115"/>
+  </g>
+  <g fill="#d4af37" opacity=".8"><circle cx="440" cy="330" r="18"/><circle cx="600" cy="350" r="22"/><circle cx="760" cy="360" r="18"/></g>
+  <text x="70" y="100" fill="#d9f3f1" font-family="Georgia,serif" font-size="38">DETALLE NUPCIAL</text>
+</svg>

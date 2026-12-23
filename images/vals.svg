@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#081817"/><stop offset=".7" stop-color="#315956"/><stop offset="1" stop-color="#d4af37"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <ellipse cx="600" cy="660" rx="430" ry="90" fill="#fff" opacity=".12"/>
+  <g fill="#f3f3ef"><circle cx="520" cy="390" r="52"/><circle cx="680" cy="390" r="52"/></g>
+  <path d="M520 442c-170 70-180 210-230 280M680 442c170 70 180 210 230 280" fill="none" stroke="#f3f3ef" stroke-width="90" stroke-linecap="round"/>
+  <text x="70" y="100" fill="#d9f3f1" font-family="Georgia,serif" font-size="38">PRIMER BAILE</text>
+</svg>
